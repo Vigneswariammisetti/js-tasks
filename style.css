@@ -1,0 +1,25 @@
+.heading{
+    text-align: center;
+    color:red;
+    background-color: aquamarine;
+}
+.btn{
+    margin-left: 15%;
+    border-radius: 15%;
+    margin-top: 100px;
+}
+#g_btn{
+    background-color: green;
+    color:azure
+    
+}
+#b_btn{
+    background-color: skyblue;
+}
+#p_btn{
+    background-color: purple;
+    color:azure
+}
+#o_btn{
+    background-color: orange;
+}
